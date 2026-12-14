@@ -9,7 +9,7 @@ export default function ClickGame() {
   const [leaderboard, setLeaderboard] = useState([]);
   const [currentImage, setCurrentImage] = useState(1);
   const [imagesLoaded, setImagesLoaded] = useState(false);
-  const API_BASE_URL = "https://6f49a7d13502.ngrok-free.app";
+  const API_BASE_URL = process.env.REACT_APP_API_URL || "http://localhost:8000";
   
   // Preload รูปภาพทั้ง 2 รูป
   useEffect(() => {
