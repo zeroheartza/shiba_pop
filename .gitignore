@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+shiba-pop-backend/scores.db
+
+# Node
+node_modules/
+shiba-pop-frontend/build/
+.env.local
